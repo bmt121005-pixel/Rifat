@@ -1,0 +1,3 @@
+-- Initial migration placeholder.
+-- Add reviewed, versioned schema migrations here before implementing real wallet/orders.
+-- Do not treat the sample schema in the project brief as a production-complete database.
