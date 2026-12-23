@@ -1,0 +1,23 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; background: #090d18; color: #eef2ff; font-family: Arial, sans-serif; }
+a { color: inherit; }
+.page { max-width: 1120px; margin: auto; padding: 28px 22px 40px; }
+.topbar { display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #263047; padding: 12px 0 22px; }
+.brand { font-weight: 900; letter-spacing: 2px; font-size: 22px; }
+.brand span, h1 span { color: #72e0bd; }
+.status, .planned { color: #72e0bd; border: 1px solid #285c50; border-radius: 30px; padding: 7px 12px; font-size: 11px; letter-spacing: 1px; }
+.hero { padding: 90px 0 70px; max-width: 760px; }
+.eyebrow { color: #72e0bd; letter-spacing: 3px; font-size: 12px; }
+h1 { font-size: clamp(38px, 7vw, 68px); line-height: 1.05; margin: 16px 0; }
+.description { color: #aab5cc; font-size: 18px; line-height: 1.8; max-width: 680px; }
+.actions { display: flex; gap: 12px; margin-top: 28px; flex-wrap: wrap; }
+.actions a, .hero > a { background: #72e0bd; color: #07120f; text-decoration: none; padding: 13px 18px; border-radius: 9px; font-weight: 700; }
+.actions .secondary { background: #1b263b; color: #eef2ff; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+.panel { background: #111a2b; border: 1px solid #263047; border-radius: 15px; padding: 24px; }
+.panel small { color: #72e0bd; }
+.panel h2 { margin-bottom: 8px; }
+.panel p { color: #aab5cc; line-height: 1.6; min-height: 50px; }
+.panel .planned { display: inline-block; margin-top: 12px; }
+footer { color: #74809a; font-size: 12px; padding-top: 45px; }
+code { color: #72e0bd; overflow-wrap: anywhere; }
